@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cinzel", Georgia, "Times New Roman", serif;
+}
+
+/* общий фон + чёрный текст */
+html, body { @apply bg-[#FAF5EB] text-black; }
+
+/* заголовки по умолчанию Cinzel */
+h1, h2, h3 { @apply font-serif; }
